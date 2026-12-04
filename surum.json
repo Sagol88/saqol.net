@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "date": "2026-11-10",
+  "date": "2026-12-04",
   "downloads": {
     "mac": {
       "url": "/SAQOL-Mac.zip",
@@ -41,6 +41,23 @@
     }
   },
   "releases": [
+    {
+      "v": "1.0.0",
+      "date": "2026-12-04",
+      "title": "Rusça metin tanıma ve daha hızlı OCR",
+      "features": [
+        {
+          "i": "doc",
+          "t": "Rusça (Kiril) metin tanıma",
+          "d": "Taranmış belgelerde Türkçe ve İngilizceye ek olarak Rusça da tanınır. Belgenin alfabesi kendiliğinden bulunur; karışık dilli belgelerde her sayfa doğru dille okunur."
+        },
+        {
+          "i": "spark",
+          "t": "Daha hızlı metin tanıma",
+          "d": "Daha hafif tanıma modelleri ve aynı anda birden çok sayfa: çok sayfalı taramalar belirgin şekilde daha kısa sürer."
+        }
+      ]
+    },
     {
       "v": "1.0.0",
       "date": "2026-11-10",
@@ -257,6 +274,6 @@
       ]
     }
   ],
-  "build": 10054,
+  "build": 10055,
   "play": "https://play.google.com/store/apps/details?id=net.saqol.mail"
 }
