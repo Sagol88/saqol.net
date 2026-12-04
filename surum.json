@@ -31,8 +31,7 @@
       "alt": {
         "url": "/SAQOL-Android.apk",
         "label": "Play'de göremiyorsanız: doğrudan indir (APK)"
-      },
-      "build": 10053
+      }
     },
     "ios": {
       "url": "",
@@ -44,7 +43,7 @@
     {
       "v": "1.0.0",
       "date": "2026-12-04",
-      "title": "Rusça metin tanıma ve daha hızlı OCR",
+      "title": "Rusça metin tanıma, daha hızlı OCR ve Android geri tuşu düzeltmesi",
       "features": [
         {
           "i": "doc",
@@ -55,6 +54,11 @@
           "i": "spark",
           "t": "Daha hızlı metin tanıma",
           "d": "Daha hafif tanıma modelleri ve aynı anda birden çok sayfa: çok sayfalı taramalar belirgin şekilde daha kısa sürer."
+        },
+        {
+          "i": "lock",
+          "t": "Android'de geri tuşu",
+          "d": "Geri tuşuna basınca açılış logosunda takılma giderildi; açılış uzun sürerse uygulama kendini toparlar, gerekirse \"Tekrar dene\" düğmesi çıkar."
         }
       ]
     },
